@@ -10,7 +10,7 @@
 This project implements a **BLE Sentry** - a security monitoring system that scans for Bluetooth Low Energy devices and alerts when unknown devices are detected. More importantly, it **demonstrates critical security vulnerabilities** in MAC address-based authentication by weaponizing the system with a Flipper Zero to execute multiple real-world attacks.
 
 **One-Line Summary:**
-*Billions of devices trust MAC addresses for security—and I'm going to show you why that's a mistake.*
+*Billions of devices trust MAC addresses for security, and I'm going to show you why that's a mistake.*
 
 ---
 
