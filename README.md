@@ -23,7 +23,7 @@ This project exposes a fundamental security flaw affecting **billions of devices
 - ✅ **Systems can be overwhelmed** with fake device spam (denial of service)
 - ✅ **No authentication exists at the physical layer** (anyone in range can attack)
 
-**Impact:** An attacker within BLE range (30-100+ feet) can bypass security, cause chaos, or conduct mass surveillance—using consumer hardware costing less than $200.
+**Impact:** An attacker within BLE range (30-100+ feet) can bypass security, cause chaos, or conduct mass surveillance, using consumer hardware costing less than $200.
 
 ---
 
@@ -119,4 +119,33 @@ hciconfig
 # Check Python version
 python3 --version
 # Should be 3.11+
+```
+
+### **2. Clone This Repository
+
+```bash
+cd ~
+git clone https://github.com/yourusername/bledevicealert.git
+cd bledevicealert
+```
+
+### **3. Create Whitelist
+
+```bash
+nano whitelist.txt
+```
+Add trusted device MAC addresses (one per line):
+```bash
+# Trusted Devices
+AA:BB:CC:DD:EE:FF
+11:22:33:44:55:66
+```
+
+### **4. Install Unleashed Firmware on Flipper Zero
+Connect Flipper to laptop via USB
+Download qFlipper: https://flipperzero.one/update
+Open qFlipper → Install from file
+Download Unleashed firmware: https://github.com/DarkFlippers/unleashed-firmware/releases/latest
+Install the .tgz file
+
 
