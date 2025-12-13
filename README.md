@@ -121,7 +121,7 @@ python3 --version
 # Should be 3.11+
 ```
 
-### **2. Clone This Repository
+### **2. Clone This Repository**
 
 ```bash
 cd ~
@@ -129,7 +129,7 @@ git clone https://github.com/yourusername/bledevicealert.git
 cd bledevicealert
 ```
 
-### **3. Create Whitelist
+### **3. Create Whitelist**
 
 ```bash
 nano whitelist.txt
@@ -141,11 +141,11 @@ AA:BB:CC:DD:EE:FF
 11:22:33:44:55:66
 ```
 
-### **4. Install Unleashed Firmware on Flipper Zero
-Connect Flipper to laptop via USB
-Download qFlipper: https://flipperzero.one/update
-Open qFlipper → Install from file
-Download Unleashed firmware: https://github.com/DarkFlippers/unleashed-firmware/releases/latest
-Install the .tgz file
+### **4. Install Unleashed Firmware on Flipper Zero**
+- Connect Flipper to laptop via USB
+- Download qFlipper: https://flipperzero.one/update
+- Open qFlipper → Install from file
+- Download Unleashed firmware: https://github.com/DarkFlippers/unleashed-firmware/releases/latest
+- Install the `.tgz` file
 
 
